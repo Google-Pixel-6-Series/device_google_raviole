@@ -17,7 +17,7 @@ git clone --depth=1 https://github.com/Google-Pixel-6-Series/device_google_gs101
 git clone --depth=1 https://github.com/Google-Pixel-6-Series/device_google_gs-common.git -b evo device/google/gs-common
 git clone --depth=1 https://github.com/LineageOS/android_device_google_raviole-kernels.git -b lineage-24.0 device/google/raviole-kernels
 git clone --depth=1 https://github.com/Google-Pixel-6-Series/vendor_google_oriole.git -b evo vendor/google/oriole
-git clone --depth=1 https://github.com/Google-Pixel-6-Series/vendor_google_oriole.git -b evo vendor/google/oriole
+git clone --depth=1 https://github.com/Google-Pixel-6-Series/vendor_google_raven.git -b evo vendor/google/raven
 
 echo 'Verification...'
 echo 'OK'
