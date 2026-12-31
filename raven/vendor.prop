@@ -14,6 +14,10 @@ vendor.display.0.brightness.dimming.usage=1
 # SVN
 ro.vendor.build.svn=07
 
+# ScrollOptimizer
+persist.sys.perf.scroll_opt=true
+persist.sys.perf.scroll_opt.heavy_app=1
+
 # UWB
 ro.vendor.uwb.calibration.calibrationpaths=/vendor/etc/uwb/calib_paths
 
